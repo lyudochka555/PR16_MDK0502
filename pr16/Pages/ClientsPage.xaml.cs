@@ -15,9 +15,7 @@ using System.Windows.Shapes;
 
 namespace pr16.Pages
 {
-    /// <summary>
-    /// Логика взаимодействия для ClientsPage.xaml
-    /// </summary>
+
     public partial class ClientsPage : Page
     {
         public ClientsPage()

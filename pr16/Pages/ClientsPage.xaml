@@ -1,0 +1,61 @@
+﻿<Page x:Class="pr16.Pages.ClientsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      mc:Ignorable="d"
+      d:DesignHeight="600" d:DesignWidth="900"
+      Title="Клиенты"
+      Background="#F8FAFC">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#6B21A8">
+            <Grid Margin="20,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Grid.Column="0" Text="🏋️‍♂️" FontSize="28" VerticalAlignment="Center" Margin="0,0,15,0"/>
+                <TextBlock Grid.Column="1" Text="База клиентов" Foreground="White" FontSize="22" FontWeight="Bold" VerticalAlignment="Center"/>
+
+                <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
+                    <Button Content="Тренеры" Width="100" Height="35" Margin="0,0,10,0"
+                            Background="#9333EA" Foreground="White" BorderThickness="0" Cursor="Hand" Click="GoToTrainers">
+                        <Button.Resources>
+                            <Style TargetType="Border">
+                                <Setter Property="CornerRadius" Value="5"/>
+                            </Style>
+                        </Button.Resources>
+                    </Button>
+                    <Button Content="+ Добавить" Width="110" Height="35" Margin="0,0,10,0"
+                            Background="#A855F7" Foreground="White" BorderThickness="0" FontWeight="SemiBold" Cursor="Hand" Click="AddClient">
+                        <Button.Resources>
+                            <Style TargetType="Border">
+                                <Setter Property="CornerRadius" Value="5"/>
+                            </Style>
+                        </Button.Resources>
+                    </Button>
+                    <Button Content="Выход" Width="80" Height="35"
+                            Background="#EF4444" Foreground="White" BorderThickness="0" Cursor="Hand" Click="Exit">
+                        <Button.Resources>
+                            <Style TargetType="Border">
+                                <Setter Property="CornerRadius" Value="5"/>
+                            </Style>
+                        </Button.Resources>
+                    </Button>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Margin="30">
+            <StackPanel x:Name="parentList"/>
+        </ScrollViewer>
+    </Grid>
+</Page>

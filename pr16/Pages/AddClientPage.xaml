@@ -59,8 +59,6 @@
                         <ComboBoxItem Content="Месячный"/>
                         <ComboBoxItem Content="Годовой"/>
                     </ComboBox>
-
-      
                     <Button x:Name="btnSave" Content="Сохранить" Width="200" Height="40" 
                             HorizontalAlignment="Right" Margin="0,20,0,0"
                             Background="#7E22CE" Foreground="White" BorderThickness="0" FontSize="16" FontWeight="SemiBold" Cursor="Hand" Click="SaveClient">

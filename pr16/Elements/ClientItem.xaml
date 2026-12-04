@@ -9,7 +9,6 @@
         <Border.Effect>
             <DropShadowEffect Color="#cbd5e1" BlurRadius="15" ShadowDepth="3" Opacity="0.3"/>
         </Border.Effect>
-
         <Grid>
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="Auto"/>
